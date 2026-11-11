@@ -97,12 +97,7 @@ struct NotesView: View {
                 }
                 .buttonStyle(.plain).font(.caption).foregroundStyle(.secondary)
 
-                TextEditor(text: Binding(get: { note.text }, set: { store.update(note.id, text: $0) }))
-                    .font(.system(size: 13))
-                    .scrollContentBackground(.hidden)
-                    .scrollIndicators(.automatic)
-                    .padding(6)
-                    .background(.white.opacity(0.05), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                NoteEditor(store: store, noteID: note.id, initialText: note.text)
                     .id(note.id)
             }
         } else {
@@ -125,5 +120,30 @@ struct NotesView: View {
             try? await Task.sleep(for: .seconds(1.5))
             if copiedID == note.id { copiedID = nil }
         }
+    }
+}
+
+/// The note's text. It keeps its own copy while you type and only sends changes to the store,
+/// so the store redrawing the tab never puts the text back into the editor (which moved the
+/// cursor to the end when typing or pasting in the middle).
+private struct NoteEditor: View {
+    let store: NoteStore
+    let noteID: UUID
+    @State private var text: String
+
+    init(store: NoteStore, noteID: UUID, initialText: String) {
+        self.store = store
+        self.noteID = noteID
+        _text = State(initialValue: initialText)
+    }
+
+    var body: some View {
+        TextEditor(text: $text)
+            .font(.system(size: 13))
+            .scrollContentBackground(.hidden)
+            .scrollIndicators(.automatic)
+            .padding(6)
+            .background(.white.opacity(0.05), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+            .onChange(of: text) { _, text in store.update(noteID, text: text) }
     }
 }
