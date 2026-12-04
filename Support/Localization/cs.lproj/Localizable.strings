@@ -22,6 +22,7 @@
 "%lld min" = "%lld min";
 "%lld min past your bedtime" = "Už %lld min po čase spánku";
 "%lld more min" = "Ještě %lld min";
+"%lld of %lld checks OK" = "%lld z %lld kontrol OK";
 "%lld of %lld so far today." = "Dnes zatím %lld z %lld.";
 "%lld overdue" = "%lld po termínu";
 "%lld tasks · %lld meetings" = "úkolů: %lld · schůzek: %lld";
@@ -57,6 +58,8 @@
 "Add your %@ API key in Settings → Assistant." = "Přidej klíč API %@ v Nastavení → Asistent.";
 "Add your Notion integration and choose task databases in Settings → Tasks." = "Přidej integraci Notionu a vyber databáze úkolů v Nastavení → Úkoly.";
 "Add, change and remind about habits" = "Přidat, změnit návyky a připomínky";
+"Address" = "Adresa";
+"Addresses and users of the server" = "Adresy a uživatelé serveru";
 "All habits" = "Všechny návyky";
 "Allow Calendar" = "Povolit kalendář";
 "Allow Once" = "Povolit jednou";
@@ -114,8 +117,10 @@
 "Check Now" = "Zkontrolovat";
 "Check for Updates…" = "Zkontrolovat aktualizace…";
 "Check for updates automatically" = "Kontrolovat aktualizace automaticky";
+"Check the server again" = "Znovu zkontrolovat server";
 "Checked %@" = "Zkontrolováno %@";
 "Checking for updates…" = "Hledám aktualizace…";
+"Checking…" = "Kontroluji…";
 "Choose a project or chat" = "Vyber projekt nebo chat";
 "Choose the microphone" = "Vybrat mikrofon";
 "Claude and ChatGPT, what they know about you and what they may do on your Mac." = "Claude a ChatGPT: co o tobě vědí a co smějí dělat na tvém Macu.";
@@ -138,13 +143,14 @@
 "Close the laptop and get some rest." = "Zavři notebook a odpočiň si.";
 "Close the laptop and get some rest. Good night!" = "Zavři notebook a odpočiň si. Dobrou noc!";
 "Computer sound" = "Zvuk z počítače";
-"Connect" = "Připojit";
+"Connect" = "Připojení";
 "Connect Google to see your calendar" = "Připoj Google a uvidíš svůj kalendář";
 "Connect Notion" = "Připojit Notion";
 "Connect Notion or ClickUp to see your tasks" = "Připoj Notion nebo ClickUp a uvidíš své úkoly";
 "Connect Notion to see your tasks" = "Připoj Notion a uvidíš své úkoly";
 "Connect them in Settings → Services." = "Připoj je v Nastavení → Služby.";
 "Connected" = "Připojeno";
+"Connected." = "Připojeno.";
 "Continue automatically" = "Pokračovat automaticky";
 "Copied" = "Zkopírováno";
 "Copied image" = "Zkopírovaný obrázek";
@@ -156,6 +162,7 @@
 "Copy Link" = "Kopírovat odkaz";
 "Copy answer" = "Kopírovat odpověď";
 "Copy code" = "Kopírovat kód";
+"Copy full status" = "Kopírovat celý stav";
 "Couldn't check for updates" = "Aktualizace se nepodařilo zkontrolovat";
 "Couldn't install the update: %@" = "Aktualizaci se nepodařilo nainstalovat: %@";
 "Couldn't load the model list (error %lld)." = "Seznam modelů se nepodařilo načíst (chyba %lld).";
@@ -170,6 +177,7 @@
 "Create a free key in Google AI Studio and paste it as the API key." = "Vytvoř si zdarma klíč v Google AI Studiu a vlož ho jako klíč API.";
 "Create folder %@" = "Vytvořit složku %@";
 "Create folders" = "Vytváření složek";
+"Current mode" = "Aktuální režim";
 "Cut" = "Vyjmout";
 "Decisions" = "Rozhodnutí";
 "Default microphone" = "Výchozí mikrofon";
@@ -238,6 +246,7 @@
 "For This Chat" = "Pro tento chat";
 "For This Project" = "Pro projekt";
 "Friday and Saturday nights" = "Pátek a sobota v noci";
+"Gaming" = "Hry";
 "General" = "Obecné";
 "Get one at %@" = "Získáš na %@";
 "GitHub didn't start the sign-in. Try again." = "GitHub přihlášení nezahájil. Zkus to znovu.";
@@ -256,6 +265,9 @@
 "Habits" = "Návyky";
 "Habits show at the top of the Tasks tab. Click one to mark it; right-click a counted habit to take one back." = "Návyky se zobrazují nahoře na kartě Tasks. Klikni pro označení; pravým kliknutím u počítaného jeden uber.";
 "Hi! I'm RightHand, your right hand on the Mac." = "Ahoj! Jsem RightHand, tvoje pravá ruka na Macu.";
+"Home Server" = "Domácí server";
+"Home server" = "Domácí server";
+"Home server: %@ mode" = "Domácí server: režim %@";
 "Homework" = "Domácí úkoly";
 "How productive the meeting was" = "Jak produktivní schůzka byla";
 "How the AI should work in this project, e.g. “Help me with my thesis. Answer in Ukrainian, briefly.”" = "Jak má AI v tomto projektu pracovat, např. „Pomáhej mi s diplomkou. Odpovídej česky a stručně.“";
@@ -286,6 +298,8 @@
 "Later" = "Později";
 "Later on weekends" = "O víkendu později";
 "Lecture" = "Přednáška";
+"Linux (WSL)" = "Linux (WSL)";
+"Linux address" = "Adresa Linuxu";
 "List %@" = "Zobrazit obsah %@";
 "List ClickUp tasks" = "Vypsat úkoly v ClickUp";
 "List files" = "Výpis souborů";
@@ -315,6 +329,7 @@
 "Microsoft sign-in failed. Try again." = "Přihlášení k Microsoftu se nepovedlo. Zkus to znovu.";
 "Microsoft sign-in was cancelled (%@)." = "Přihlášení k Microsoftu bylo zrušeno (%@).";
 "Minimize" = "Minimalizovat";
+"Mode status" = "Stav režimu";
 "Model" = "Model";
 "Models from GitHub Models; a Copilot subscription gives higher limits." = "Modely z GitHub Models; předplatné Copilot dává vyšší limity.";
 "Move %@ to %@" = "Přesunout %@ do %@";
@@ -340,6 +355,7 @@
 "Next Week" = "Další týden";
 "Next time" = "Příště";
 "No answer came back." = "Nepřišla žádná odpověď.";
+"No answer." = "Žádná odpověď.";
 "No databases found. In Notion, open a task database → ••• → Connections → add your integration, then press Reload." = "Žádné databáze. V Notionu otevři databázi úkolů → ••• → Connections → přidej svou integraci a pak stiskni Znovu načíst.";
 "No folders yet." = "Zatím žádné složky.";
 "No habits for today" = "Na dnešek žádné návyky";
@@ -351,6 +367,7 @@
 "No recordings yet." = "Zatím žádné nahrávky.";
 "No screen to record." = "Není co nahrávat.";
 "No speech was found in this recording." = "V této nahrávce nebyla nalezena řeč.";
+"No status yet." = "Zatím žádný stav.";
 "No tasks were agreed on." = "Nebyly dohodnuty žádné úkoly.";
 "No transcript yet." = "Přepis zatím není.";
 "None" = "Žádný";
@@ -392,6 +409,7 @@
 "Open in Google Calendar" = "Otevřít v Google Kalendáři";
 "Open in Jira" = "Otevřít v Jiře";
 "Open in Notion" = "Otevřít v Notionu";
+"Open in Terminal" = "Otevřít v Terminálu";
 "Open issues assigned to you" = "Otevřené úkoly přiřazené tobě";
 "Open questions" = "Otevřené otázky";
 "Open tasks assigned to you or to nobody" = "Otevřené úkoly přiřazené tobě nebo nikomu";
@@ -417,6 +435,7 @@
 "Play" = "Přehrát";
 "Play sound" = "Přehrát zvuk";
 "Pomodoro" = "Pomodoro";
+"Port" = "Port";
 "Postpone %lld min" = "Odložit o %lld min";
 "Preparing %@…" = "Připravuji: %@…";
 "Preparing the speech model. The first time this takes a few minutes." = "Připravuji model rozpoznávání. Poprvé to trvá pár minut.";
@@ -496,12 +515,15 @@
 "Review" = "Shrnutí";
 "Reviews of your recordings: summary, timeline, tasks and assessment." = "Recenze tvých nahrávek: shrnutí, časová osa, úkoly a hodnocení.";
 "RightHand %@ is available" = "Je k dispozici RightHand %@";
+"RightHand connects with your SSH key from ssh-agent, like Terminal. If the key has a passphrase, unlock it once with `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` — RightHand never asks for or keeps the passphrase." = "RightHand se připojuje tvým SSH klíčem z ssh-agenta, stejně jako Terminál. Má-li klíč heslo, odemkni ho jednou: `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` — RightHand se na heslo nikdy neptá ani ho neukládá.";
 "RightHand is connected to Google. You can close this tab." = "RightHand je připojený ke Googlu. Tuto kartu můžeš zavřít.";
 "RightHand is connected. You can close this tab." = "RightHand je připojený. Tuto kartu můžeš zavřít.";
 "RightHand is up to date" = "RightHand je aktuální";
 "RightHand needs access to your Desktop to add screenshots automatically" = "RightHand potřebuje přístup k Ploše, aby mohl automaticky přidávat snímky obrazovky";
 "Run Terminal commands" = "Příkazy Terminálu";
 "Run a command in %@" = "Spustit příkaz v %@";
+"Runs work, gaming or status here (the PC's mode.ps1 behind SSH)." = "Zde se spouští work, gaming a status (mode.ps1 na PC přes SSH).";
+"Runs “%@” on the PC" = "Spustí „%@“ na PC";
 "Same as RightHand" = "Stejně jako RightHand";
 "Same as the chat" = "Stejně jako v chatu";
 "Save" = "Uložit";
@@ -532,6 +554,8 @@
 "Send" = "Odeslat";
 "Send (Return)" = "Odeslat (Return)";
 "Send Recording" = "Odeslat nahrávku";
+"Server" = "Server";
+"Server settings" = "Nastavení serveru";
 "Services" = "Služby";
 "Sessions" = "Sezení";
 "Settings" = "Nastavení";
@@ -589,6 +613,9 @@
 "Streaks, completion and a calendar of your habits" = "Série, plnění a kalendář tvých návyků";
 "Summarizing the earlier conversation…" = "Shrnuji dřívější část konverzace…";
 "Summary" = "Shrnutí";
+"Switch to it" = "Přepnout";
+"Switching…" = "Přepínám…";
+"Tailscale name" = "Název v Tailscale";
 "Take an Eye Break Now" = "Dopřát očím odpočinek teď";
 "Talk shortcut" = "Zkratka pro mluvení";
 "Talk to %@ (%@)" = "Mluvit s %@ (%@)";
@@ -598,6 +625,7 @@
 "Tasks assigned to others are hidden" = "Úkoly přiřazené ostatním jsou skryté";
 "Tasks done" = "Hotové úkoly";
 "Team meeting" = "Týmová schůzka";
+"Test Connection" = "Otestovat připojení";
 "Text, images and files you copy appear here." = "Objeví se tu zkopírovaný text, obrázky a soubory.";
 "The 20-20-20 rule: every 20 minutes, look 20 feet (6 m) away for 20 seconds." = "Pravidlo 20-20-20: každých 20 minut se na 20 sekund podívej 6 m daleko.";
 "The AI can find, read and change your ClickUp tasks (it asks first)." = "AI může hledat, číst a měnit tvé úkoly v ClickUp (nejdřív se zeptá).";
@@ -607,6 +635,7 @@
 "The ElevenLabs API key was rejected." = "Klíč API ElevenLabs byl odmítnut.";
 "The GitHub sign-in failed." = "Přihlášení přes GitHub se nezdařilo.";
 "The code expired. Sign in again." = "Platnost kódu vypršela. Přihlas se znovu.";
+"The command failed." = "Příkaz selhal.";
 "The download doesn't contain RightHand." = "Stažený soubor neobsahuje RightHand.";
 "The download failed." = "Stahování se nezdařilo.";
 "The first time, macOS asks to let RightHand control each browser. Click OK." = "Napoprvé se macOS zeptá, zda RightHand smí ovládat každý prohlížeč. Klikni na OK.";
@@ -619,6 +648,11 @@
 "The recording couldn't be saved." = "Nahrávku se nepodařilo uložit.";
 "The review came back in an unexpected form. Try Analyze Again." = "Shrnutí přišlo v neočekávané podobě. Zkus Analyzovat znovu.";
 "The review was cut off (the model's answer limit). Try Analyze Again or choose another model." = "Recenze byla useknutá (limit odpovědi modelu). Zkus Analyze Again nebo vyber jiný model.";
+"The server doesn't answer. Is the PC on and Tailscale connected?" = "Server neodpovídá. Je PC zapnuté a Tailscale připojený?";
+"The server is in this mode" = "Server je v tomto režimu";
+"The server refused the SSH key. Unlock the key (below) or check the user name." = "Server odmítl SSH klíč. Odemkni klíč (níže) nebo zkontroluj uživatele.";
+"The server's address can't be found. Check it in Settings → Home Server." = "Adresu serveru nelze najít. Zkontroluj ji v Nastavení → Domácí server.";
+"The server's identity changed since the last connection. Check it in Terminal before connecting." = "Identita serveru se od posledního připojení změnila. Před připojením to ověř v Terminálu.";
 "The sign-in was cancelled on GitHub." = "Přihlášení bylo na GitHubu zrušeno.";
 "The timer starts over when you're away from the Mac for 2 minutes or lock the screen. During a break press Esc to skip." = "Časovač začne znovu, když jsi 2 minuty pryč od Macu nebo zamkneš obrazovku. Během přestávky přeskočíš klávesou Esc.";
 "The voice assistant: shortcut, wake word, microphone, languages and voice." = "Hlasový asistent: zkratka, probouzecí slovo, mikrofon, jazyky a hlas.";
@@ -653,6 +687,7 @@
 "Turn Off" = "Vypnout";
 "Turn on Ellipse" = "Zapnout Ellipse";
 "Undo" = "Zpět";
+"Unlock the key once, in Terminal" = "Odemkni klíč jednou v Terminálu";
 "Unpin panel" = "Odepnout panel";
 "Untitled" = "Bez názvu";
 "Up to %lld hours · about 1.5 GB per hour · voice and computer sound on separate tracks" = "Až %lld hodiny · asi 1,5 GB za hodinu · hlas a zvuk počítače na samostatných stopách";
@@ -663,6 +698,8 @@
 "Use This Folder" = "Použít tuto složku";
 "Use project memory" = "Použít paměť projektu";
 "Use ⌘, ⌥ or ⌃ together with a key." = "Použij ⌘, ⌥ nebo ⌃ spolu s klávesou.";
+"Used for Connect and Open in Terminal on the Server tab." = "Pro připojení a „Otevřít v Terminálu“ na kartě Server.";
+"User" = "Uživatel";
 "Version %@" = "Verze %@";
 "Version %@ (%@)" = "Verze %@ (%@)";
 "Version and links." = "Verze a odkazy.";
@@ -683,6 +720,8 @@
 "Who you are, what you work on, how you like answers, links (GitHub, LinkedIn, website…). Claude and ChatGPT read this at the start of every chat." = "Kdo jsi, na čem pracuješ, jaké odpovědi máš rád, odkazy (GitHub, LinkedIn, web…). Claude a ChatGPT si to přečtou na začátku každého chatu.";
 "Who you are, what you work on, how you like answers, links (GitHub, LinkedIn, website…). Every AI reads this at the start of every chat." = "Kdo jsi, na čem pracuješ, jaké odpovědi máš rád, odkazy (GitHub, LinkedIn, web…). Každá AI si to přečte na začátku každého chatu.";
 "Window" = "Okno";
+"Windows: mode switch" = "Windows: přepínač režimů";
+"Work" = "Práce";
 "Work with the whole Mac" = "Pracovat s celým Macem";
 "Workshop" = "Workshop";
 "Write down anything. The AI can read your notes and send you links to them." = "Zapisuj si cokoli. AI umí číst tvé poznámky a posílat ti na ně odkazy.";
@@ -692,6 +731,7 @@
 "Writing the review…" = "Píšu shrnutí…";
 "You have %@." = "Máš %@.";
 "You have %@. RightHand downloads the new version, replaces itself in Applications and starts again." = "Máš %@. RightHand stáhne novou verzi, nahradí se v Aplikacích a znovu se spustí.";
+"Your PC at home, reached over Tailscale: its mode switch and its Linux." = "Tvoje domácí PC přes Tailscale: přepínač režimů a jeho Linux.";
 "Your microphone, on its own track" = "Tvůj mikrofon, na samostatné stopě";
 "Your open Jira issues appear in the Tasks tab (tick one to move it to Done), and the AI can search and read issues." = "Tvoje otevřené úkoly z Jiry se objeví na kartě Úkoly (kolečko je přesune do Done) a AI je může hledat a číst.";
 "Your recordings will appear here. They're saved in Movies → RightHand Recordings." = "Tady se objeví tvoje nahrávky. Ukládají se do Filmy → RightHand Recordings.";
@@ -714,6 +754,8 @@
 "mark done" = "označit jako hotové";
 "min" = "min";
 "of %lld" = "z %lld";
+"offline" = "offline";
+"online" = "online";
 "priority “%@”" = "priorita „%@“";
 "quitting" = "odvykám";
 "recordings only" = "jen nahrávky";

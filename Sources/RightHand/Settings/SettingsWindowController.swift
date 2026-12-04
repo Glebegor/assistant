@@ -35,7 +35,7 @@ final class SettingsWindowController {
 }
 
 enum SettingsPage: String, CaseIterable, Identifiable {
-    case general, assistant, ellipse, services, pomodoro, habits, eyeRest, sleep, shelf, blocking, about
+    case general, assistant, ellipse, services, pomodoro, habits, homeServer, eyeRest, sleep, shelf, blocking, about
 
     var id: Self { self }
 
@@ -47,6 +47,7 @@ enum SettingsPage: String, CaseIterable, Identifiable {
         case .services: "Services"
         case .pomodoro: "Pomodoro"
         case .habits: "Habits"
+        case .homeServer: "Home Server"
         case .eyeRest: "Eye Rest"
         case .sleep: "Sleep"
         case .shelf: "Shelf"
@@ -63,6 +64,7 @@ enum SettingsPage: String, CaseIterable, Identifiable {
         case .services: "Notion, ClickUp and Google for tasks and for the AI."
         case .pomodoro: "Focus and break lengths, sounds."
         case .habits: "What you want to do regularly, or stop doing, and when to be reminded."
+        case .homeServer: "Your PC at home, reached over Tailscale: its mode switch and its Linux."
         case .eyeRest: "Short breaks for your eyes."
         case .sleep: "A reminder to go to bed on time."
         case .shelf: "Clipboard history, files and screenshots."
@@ -79,6 +81,7 @@ enum SettingsPage: String, CaseIterable, Identifiable {
         case .services: "square.stack.3d.up"
         case .pomodoro: "timer"
         case .habits: "repeat.circle"
+        case .homeServer: "server.rack"
         case .eyeRest: "eye"
         case .sleep: "moon"
         case .shelf: "tray"
@@ -143,6 +146,7 @@ struct SettingsRootView: View {
         case .services: TasksSettingsPane(store: tasks)
         case .pomodoro: PomodoroSettingsPane()
         case .habits: HabitsSettingsPane()
+        case .homeServer: HomeServerSettingsPane()
         case .eyeRest: EyeRestSettingsPane()
         case .sleep: SleepSettingsPane()
         case .shelf: ShelfSettingsPane()

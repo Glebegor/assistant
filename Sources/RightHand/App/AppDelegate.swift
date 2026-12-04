@@ -9,6 +9,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private let tasks = TaskStore()
     private let calendar = CalendarStore()
     private let notes = NoteStore()
+    private let server = HomeServer()
     private lazy var voice = VoiceAssistant(chat: chat)
     private let recorder = ScreenRecorder()
     private let sleep = SleepReminder()
@@ -38,7 +39,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         blocker = URLBlocker(pomodoro: pomodoro)
         let projectsWindow = ProjectsWindowController(store: projects, openSettings: { settings.show() })
         self.projectsWindow = projectsWindow
-        let notch = NotchController(pomodoro: pomodoro, shelf: shelf, tasks: tasks, calendar: calendar, notes: notes, chat: chat, voice: voice, recorder: recorder, sleep: sleep,
+        let notch = NotchController(pomodoro: pomodoro, shelf: shelf, tasks: tasks, calendar: calendar, notes: notes, server: server, chat: chat, voice: voice, recorder: recorder, sleep: sleep,
                                     analyzer: analyzer, openReview: { [weak self] in self?.reviewWindows.show($0) },
                                     openSettings: { settings.show() }, openProjects: { projectsWindow.show() })
         self.notch = notch

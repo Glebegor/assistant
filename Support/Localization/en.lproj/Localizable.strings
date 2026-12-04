@@ -22,6 +22,7 @@
 "%lld min" = "%lld min";
 "%lld min past your bedtime" = "%lld min past your bedtime";
 "%lld more min" = "%lld more min";
+"%lld of %lld checks OK" = "%lld of %lld checks OK";
 "%lld of %lld so far today." = "%lld of %lld so far today.";
 "%lld overdue" = "%lld overdue";
 "%lld tasks · %lld meetings" = "%lld tasks · %lld meetings";
@@ -57,6 +58,8 @@
 "Add your %@ API key in Settings → Assistant." = "Add your %@ API key in Settings → Assistant.";
 "Add your Notion integration and choose task databases in Settings → Tasks." = "Add your Notion integration and choose task databases in Settings → Tasks.";
 "Add, change and remind about habits" = "Add, change and remind about habits";
+"Address" = "Address";
+"Addresses and users of the server" = "Addresses and users of the server";
 "All habits" = "All habits";
 "Allow Calendar" = "Allow Calendar";
 "Allow Once" = "Allow Once";
@@ -114,8 +117,10 @@
 "Check Now" = "Check Now";
 "Check for Updates…" = "Check for Updates…";
 "Check for updates automatically" = "Check for updates automatically";
+"Check the server again" = "Check the server again";
 "Checked %@" = "Checked %@";
 "Checking for updates…" = "Checking for updates…";
+"Checking…" = "Checking…";
 "Choose a project or chat" = "Choose a project or chat";
 "Choose the microphone" = "Choose the microphone";
 "Claude and ChatGPT, what they know about you and what they may do on your Mac." = "Claude and ChatGPT, what they know about you and what they may do on your Mac.";
@@ -145,6 +150,7 @@
 "Connect Notion to see your tasks" = "Connect Notion to see your tasks";
 "Connect them in Settings → Services." = "Connect them in Settings → Services.";
 "Connected" = "Connected";
+"Connected." = "Connected.";
 "Continue automatically" = "Continue automatically";
 "Copied" = "Copied";
 "Copied image" = "Copied image";
@@ -156,6 +162,7 @@
 "Copy Link" = "Copy Link";
 "Copy answer" = "Copy answer";
 "Copy code" = "Copy code";
+"Copy full status" = "Copy full status";
 "Couldn't check for updates" = "Couldn't check for updates";
 "Couldn't install the update: %@" = "Couldn't install the update: %@";
 "Couldn't load the model list (error %lld)." = "Couldn't load the model list (error %lld).";
@@ -170,6 +177,7 @@
 "Create a free key in Google AI Studio and paste it as the API key." = "Create a free key in Google AI Studio and paste it as the API key.";
 "Create folder %@" = "Create folder %@";
 "Create folders" = "Create folders";
+"Current mode" = "Current mode";
 "Cut" = "Cut";
 "Decisions" = "Decisions";
 "Default microphone" = "Default microphone";
@@ -238,6 +246,7 @@
 "For This Chat" = "For This Chat";
 "For This Project" = "For This Project";
 "Friday and Saturday nights" = "Friday and Saturday nights";
+"Gaming" = "Gaming";
 "General" = "General";
 "Get one at %@" = "Get one at %@";
 "GitHub didn't start the sign-in. Try again." = "GitHub didn't start the sign-in. Try again.";
@@ -256,6 +265,9 @@
 "Habits" = "Habits";
 "Habits show at the top of the Tasks tab. Click one to mark it; right-click a counted habit to take one back." = "Habits show at the top of the Tasks tab. Click one to mark it; right-click a counted habit to take one back.";
 "Hi! I'm RightHand, your right hand on the Mac." = "Hi! I'm RightHand, your right hand on the Mac.";
+"Home Server" = "Home Server";
+"Home server" = "Home server";
+"Home server: %@ mode" = "Home server: %@ mode";
 "Homework" = "Homework";
 "How productive the meeting was" = "How productive the meeting was";
 "How the AI should work in this project, e.g. “Help me with my thesis. Answer in Ukrainian, briefly.”" = "How the AI should work in this project, e.g. “Help me with my thesis. Answer in Ukrainian, briefly.”";
@@ -286,6 +298,8 @@
 "Later" = "Later";
 "Later on weekends" = "Later on weekends";
 "Lecture" = "Lecture";
+"Linux (WSL)" = "Linux (WSL)";
+"Linux address" = "Linux address";
 "List %@" = "List %@";
 "List ClickUp tasks" = "List ClickUp tasks";
 "List files" = "List files";
@@ -315,6 +329,7 @@
 "Microsoft sign-in failed. Try again." = "Microsoft sign-in failed. Try again.";
 "Microsoft sign-in was cancelled (%@)." = "Microsoft sign-in was cancelled (%@).";
 "Minimize" = "Minimize";
+"Mode status" = "Mode status";
 "Model" = "Model";
 "Models from GitHub Models; a Copilot subscription gives higher limits." = "Models from GitHub Models; a Copilot subscription gives higher limits.";
 "Move %@ to %@" = "Move %@ to %@";
@@ -340,6 +355,7 @@
 "Next Week" = "Next Week";
 "Next time" = "Next time";
 "No answer came back." = "No answer came back.";
+"No answer." = "No answer.";
 "No databases found. In Notion, open a task database → ••• → Connections → add your integration, then press Reload." = "No databases found. In Notion, open a task database → ••• → Connections → add your integration, then press Reload.";
 "No folders yet." = "No folders yet.";
 "No habits for today" = "No habits for today";
@@ -351,6 +367,7 @@
 "No recordings yet." = "No recordings yet.";
 "No screen to record." = "No screen to record.";
 "No speech was found in this recording." = "No speech was found in this recording.";
+"No status yet." = "No status yet.";
 "No tasks were agreed on." = "No tasks were agreed on.";
 "No transcript yet." = "No transcript yet.";
 "None" = "None";
@@ -392,6 +409,7 @@
 "Open in Google Calendar" = "Open in Google Calendar";
 "Open in Jira" = "Open in Jira";
 "Open in Notion" = "Open in Notion";
+"Open in Terminal" = "Open in Terminal";
 "Open issues assigned to you" = "Open issues assigned to you";
 "Open questions" = "Open questions";
 "Open tasks assigned to you or to nobody" = "Open tasks assigned to you or to nobody";
@@ -417,6 +435,7 @@
 "Play" = "Play";
 "Play sound" = "Play sound";
 "Pomodoro" = "Pomodoro";
+"Port" = "Port";
 "Postpone %lld min" = "Postpone %lld min";
 "Preparing %@…" = "Preparing %@…";
 "Preparing the speech model. The first time this takes a few minutes." = "Preparing the speech model. The first time this takes a few minutes.";
@@ -496,12 +515,15 @@
 "Review" = "Review";
 "Reviews of your recordings: summary, timeline, tasks and assessment." = "Reviews of your recordings: summary, timeline, tasks and assessment.";
 "RightHand %@ is available" = "RightHand %@ is available";
+"RightHand connects with your SSH key from ssh-agent, like Terminal. If the key has a passphrase, unlock it once with `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` — RightHand never asks for or keeps the passphrase." = "RightHand connects with your SSH key from ssh-agent, like Terminal. If the key has a passphrase, unlock it once with `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` — RightHand never asks for or keeps the passphrase.";
 "RightHand is connected to Google. You can close this tab." = "RightHand is connected to Google. You can close this tab.";
 "RightHand is connected. You can close this tab." = "RightHand is connected. You can close this tab.";
 "RightHand is up to date" = "RightHand is up to date";
 "RightHand needs access to your Desktop to add screenshots automatically" = "RightHand needs access to your Desktop to add screenshots automatically";
 "Run Terminal commands" = "Run Terminal commands";
 "Run a command in %@" = "Run a command in %@";
+"Runs work, gaming or status here (the PC's mode.ps1 behind SSH)." = "Runs work, gaming or status here (the PC's mode.ps1 behind SSH).";
+"Runs “%@” on the PC" = "Runs “%@” on the PC";
 "Same as RightHand" = "Same as RightHand";
 "Same as the chat" = "Same as the chat";
 "Save" = "Save";
@@ -532,6 +554,8 @@
 "Send" = "Send";
 "Send (Return)" = "Send (Return)";
 "Send Recording" = "Send Recording";
+"Server" = "Server";
+"Server settings" = "Server settings";
 "Services" = "Services";
 "Sessions" = "Sessions";
 "Settings" = "Settings";
@@ -589,6 +613,9 @@
 "Streaks, completion and a calendar of your habits" = "Streaks, completion and a calendar of your habits";
 "Summarizing the earlier conversation…" = "Summarizing the earlier conversation…";
 "Summary" = "Summary";
+"Switch to it" = "Switch to it";
+"Switching…" = "Switching…";
+"Tailscale name" = "Tailscale name";
 "Take an Eye Break Now" = "Take an Eye Break Now";
 "Talk shortcut" = "Talk shortcut";
 "Talk to %@ (%@)" = "Talk to %@ (%@)";
@@ -598,6 +625,7 @@
 "Tasks assigned to others are hidden" = "Tasks assigned to others are hidden";
 "Tasks done" = "Tasks done";
 "Team meeting" = "Team meeting";
+"Test Connection" = "Test Connection";
 "Text, images and files you copy appear here." = "Text, images and files you copy appear here.";
 "The 20-20-20 rule: every 20 minutes, look 20 feet (6 m) away for 20 seconds." = "The 20-20-20 rule: every 20 minutes, look 20 feet (6 m) away for 20 seconds.";
 "The AI can find, read and change your ClickUp tasks (it asks first)." = "The AI can find, read and change your ClickUp tasks (it asks first).";
@@ -607,6 +635,7 @@
 "The ElevenLabs API key was rejected." = "The ElevenLabs API key was rejected.";
 "The GitHub sign-in failed." = "The GitHub sign-in failed.";
 "The code expired. Sign in again." = "The code expired. Sign in again.";
+"The command failed." = "The command failed.";
 "The download doesn't contain RightHand." = "The download doesn't contain RightHand.";
 "The download failed." = "The download failed.";
 "The first time, macOS asks to let RightHand control each browser. Click OK." = "The first time, macOS asks to let RightHand control each browser. Click OK.";
@@ -619,6 +648,11 @@
 "The recording couldn't be saved." = "The recording couldn't be saved.";
 "The review came back in an unexpected form. Try Analyze Again." = "The review came back in an unexpected form. Try Analyze Again.";
 "The review was cut off (the model's answer limit). Try Analyze Again or choose another model." = "The review was cut off (the model's answer limit). Try Analyze Again or choose another model.";
+"The server doesn't answer. Is the PC on and Tailscale connected?" = "The server doesn't answer. Is the PC on and Tailscale connected?";
+"The server is in this mode" = "The server is in this mode";
+"The server refused the SSH key. Unlock the key (below) or check the user name." = "The server refused the SSH key. Unlock the key (below) or check the user name.";
+"The server's address can't be found. Check it in Settings → Home Server." = "The server's address can't be found. Check it in Settings → Home Server.";
+"The server's identity changed since the last connection. Check it in Terminal before connecting." = "The server's identity changed since the last connection. Check it in Terminal before connecting.";
 "The sign-in was cancelled on GitHub." = "The sign-in was cancelled on GitHub.";
 "The timer starts over when you're away from the Mac for 2 minutes or lock the screen. During a break press Esc to skip." = "The timer starts over when you're away from the Mac for 2 minutes or lock the screen. During a break press Esc to skip.";
 "The voice assistant: shortcut, wake word, microphone, languages and voice." = "The voice assistant: shortcut, wake word, microphone, languages and voice.";
@@ -653,6 +687,7 @@
 "Turn Off" = "Turn Off";
 "Turn on Ellipse" = "Turn on Ellipse";
 "Undo" = "Undo";
+"Unlock the key once, in Terminal" = "Unlock the key once, in Terminal";
 "Unpin panel" = "Unpin panel";
 "Untitled" = "Untitled";
 "Up to %lld hours · about 1.5 GB per hour · voice and computer sound on separate tracks" = "Up to %lld hours · about 1.5 GB per hour · voice and computer sound on separate tracks";
@@ -663,6 +698,8 @@
 "Use This Folder" = "Use This Folder";
 "Use project memory" = "Use project memory";
 "Use ⌘, ⌥ or ⌃ together with a key." = "Use ⌘, ⌥ or ⌃ together with a key.";
+"Used for Connect and Open in Terminal on the Server tab." = "Used for Connect and Open in Terminal on the Server tab.";
+"User" = "User";
 "Version %@" = "Version %@";
 "Version %@ (%@)" = "Version %@ (%@)";
 "Version and links." = "Version and links.";
@@ -683,6 +720,8 @@
 "Who you are, what you work on, how you like answers, links (GitHub, LinkedIn, website…). Claude and ChatGPT read this at the start of every chat." = "Who you are, what you work on, how you like answers, links (GitHub, LinkedIn, website…). Claude and ChatGPT read this at the start of every chat.";
 "Who you are, what you work on, how you like answers, links (GitHub, LinkedIn, website…). Every AI reads this at the start of every chat." = "Who you are, what you work on, how you like answers, links (GitHub, LinkedIn, website…). Every AI reads this at the start of every chat.";
 "Window" = "Window";
+"Windows: mode switch" = "Windows: mode switch";
+"Work" = "Work";
 "Work with the whole Mac" = "Work with the whole Mac";
 "Workshop" = "Workshop";
 "Write down anything. The AI can read your notes and send you links to them." = "Write down anything. The AI can read your notes and send you links to them.";
@@ -692,6 +731,7 @@
 "Writing the review…" = "Writing the review…";
 "You have %@." = "You have %@.";
 "You have %@. RightHand downloads the new version, replaces itself in Applications and starts again." = "You have %@. RightHand downloads the new version, replaces itself in Applications and starts again.";
+"Your PC at home, reached over Tailscale: its mode switch and its Linux." = "Your PC at home, reached over Tailscale: its mode switch and its Linux.";
 "Your microphone, on its own track" = "Your microphone, on its own track";
 "Your open Jira issues appear in the Tasks tab (tick one to move it to Done), and the AI can search and read issues." = "Your open Jira issues appear in the Tasks tab (tick one to move it to Done), and the AI can search and read issues.";
 "Your recordings will appear here. They're saved in Movies → RightHand Recordings." = "Your recordings will appear here. They're saved in Movies → RightHand Recordings.";
@@ -714,6 +754,8 @@
 "mark done" = "mark done";
 "min" = "min";
 "of %lld" = "of %lld";
+"offline" = "offline";
+"online" = "online";
 "priority “%@”" = "priority “%@”";
 "quitting" = "quitting";
 "recordings only" = "recordings only";
