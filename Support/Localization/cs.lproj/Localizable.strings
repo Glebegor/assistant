@@ -234,6 +234,7 @@
 "Files you drop and new screenshots are copied into this folder. Each Shelf folder is a subfolder. Your originals stay where they are." = "Přetažené soubory a nové snímky obrazovky se kopírují do této složky. Každá složka Poličky je podsložkou. Originály zůstávají na svém místě.";
 "Finish signing in in your browser…" = "Dokonči přihlášení v prohlížeči…";
 "Firefox doesn't let other apps see its address bar, so it isn't blocked yet." = "Firefox nedovolí jiným aplikacím vidět adresní řádek, takže se zatím neblokuje.";
+"Fix in Settings" = "Opravit v Nastavení";
 "Flash v2.5 (fast, cheaper)" = "Flash v2.5 (rychlé, levnější)";
 "Focus" = "Soustředění";
 "Focus %@ · %lld sessions" = "Soustředění %@ · sezení: %lld";
@@ -571,6 +572,7 @@
 "Show the files in Finder" = "Zobrazit soubory ve Finderu";
 "Sign In" = "Přihlásit";
 "Sign Out" = "Odhlásit";
+"Sign in again" = "Přihlásit znovu";
 "Sign in with Google" = "Přihlásit přes Google";
 "Sign in with Microsoft" = "Přihlásit přes Microsoft";
 "Sign in with your Copilot subscription for the same models as in VS Code (Claude, the newest GPT). This uses the API of the Copilot editor plugins, which GitHub doesn't offer to other apps: it may stop working, and GitHub could limit the account. Without signing in, Copilot uses GitHub Models: create a fine-grained GitHub token with the “Models: read” permission and paste it as the API key." = "Přihlas se předplatným Copilot a budeš mít stejné modely jako ve VS Code (Claude, nejnovější GPT). Používá to API pluginů Copilot pro editory, které GitHub jiným aplikacím nenabízí: může přestat fungovat a GitHub může účet omezit. Bez přihlášení Copilot používá GitHub Models: vytvoř fine-grained token GitHubu s oprávněním „Models: read“ a vlož ho jako klíč API.";

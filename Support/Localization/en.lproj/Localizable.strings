@@ -234,6 +234,7 @@
 "Files you drop and new screenshots are copied into this folder. Each Shelf folder is a subfolder. Your originals stay where they are." = "Files you drop and new screenshots are copied into this folder. Each Shelf folder is a subfolder. Your originals stay where they are.";
 "Finish signing in in your browser…" = "Finish signing in in your browser…";
 "Firefox doesn't let other apps see its address bar, so it isn't blocked yet." = "Firefox doesn't let other apps see its address bar, so it isn't blocked yet.";
+"Fix in Settings" = "Fix in Settings";
 "Flash v2.5 (fast, cheaper)" = "Flash v2.5 (fast, cheaper)";
 "Focus" = "Focus";
 "Focus %@ · %lld sessions" = "Focus %@ · %lld sessions";
@@ -571,6 +572,7 @@
 "Show the files in Finder" = "Show the files in Finder";
 "Sign In" = "Sign In";
 "Sign Out" = "Sign Out";
+"Sign in again" = "Sign in again";
 "Sign in with Google" = "Sign in with Google";
 "Sign in with Microsoft" = "Sign in with Microsoft";
 "Sign in with your Copilot subscription for the same models as in VS Code (Claude, the newest GPT). This uses the API of the Copilot editor plugins, which GitHub doesn't offer to other apps: it may stop working, and GitHub could limit the account. Without signing in, Copilot uses GitHub Models: create a fine-grained GitHub token with the “Models: read” permission and paste it as the API key." = "Sign in with your Copilot subscription for the same models as in VS Code (Claude, the newest GPT). This uses the API of the Copilot editor plugins, which GitHub doesn't offer to other apps: it may stop working, and GitHub could limit the account. Without signing in, Copilot uses GitHub Models: create a fine-grained GitHub token with the “Models: read” permission and paste it as the API key.";

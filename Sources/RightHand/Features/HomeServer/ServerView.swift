@@ -71,7 +71,7 @@ struct ServerView: View {
                             .background((isCurrent ? tint : .white).opacity(isCurrent ? 0.16 : 0.06), in: Circle())
                         VStack(alignment: .leading, spacing: 1) {
                             Text(verbatim: mode.title).font(.system(size: 13, weight: .semibold))
-                            Text(isSwitching ? L("Switching…") : isCurrent ? L("Current mode") : L("Switch to it"))
+                            Text(verbatim: isSwitching ? L("Switching…") : isCurrent ? (server.modeNote.map { L("Current mode") + " · " + $0 } ?? L("Current mode")) : L("Switch to it"))
                                 .font(.caption2).foregroundStyle(isCurrent ? tint : .secondary)
                         }
                         Spacer()
@@ -94,28 +94,37 @@ struct ServerView: View {
     // MARK: Checks
 
     private var checks: some View {
-        VStack(alignment: .leading, spacing: 3) {
-            if server.checks.isEmpty {
-                Text(server.isBusy ? L("Checking…") : L("No status yet."))
-                    .font(.caption).foregroundStyle(.tertiary).padding(.vertical, 6)
-            }
-            ForEach(server.checks) { check in
-                HStack(alignment: .firstTextBaseline, spacing: 6) {
-                    Image(systemName: icon(check.state)).font(.system(size: 10, weight: .semibold)).foregroundStyle(color(check.state))
-                    Text(verbatim: check.name).font(.system(size: 11.5, weight: .medium)).lineLimit(1)
-                    Text(verbatim: check.value).font(.system(size: 11)).foregroundStyle(.secondary).lineLimit(1).truncationMode(.middle)
-                    Spacer(minLength: 0)
+        ScrollView {
+            VStack(alignment: .leading, spacing: 3) {
+                if server.checks.isEmpty {
+                    Text(server.isBusy ? L("Checking…") : L("No status yet."))
+                        .font(.caption).foregroundStyle(.tertiary).padding(.vertical, 6)
                 }
-                .help("\(check.name): \(check.value)")
-                .contextMenu { Button("Copy") { copy("\(check.name): \(check.value)") } }
+                ForEach(server.checks) { check in
+                    if !check.section.isEmpty, check.id == 0 || server.checks[check.id - 1].section != check.section {
+                        Text(verbatim: check.section)
+                            .font(.system(size: 9.5, weight: .semibold)).textCase(.uppercase).foregroundStyle(.tertiary)
+                            .padding(.top, check.id == 0 ? 0 : 6).padding(.bottom, 1)
+                    }
+                    HStack(alignment: .firstTextBaseline, spacing: 6) {
+                        Image(systemName: icon(check.state)).font(.system(size: 10, weight: .semibold)).foregroundStyle(color(check.state))
+                        Text(verbatim: check.name).font(.system(size: 11.5, weight: .medium)).lineLimit(1)
+                        Text(verbatim: check.value).font(.system(size: 11)).foregroundStyle(.secondary).lineLimit(1).truncationMode(.middle)
+                        Spacer(minLength: 0)
+                    }
+                    .help("\(check.name): \(check.value)")
+                    .contextMenu { Button("Copy") { copy("\(check.name): \(check.value)") } }
+                }
+                if !server.output.isEmpty {
+                    Button("Copy full status", systemImage: "doc.on.doc") { copy(server.output) }
+                        .buttonStyle(.plain).font(.caption2).foregroundStyle(.secondary).padding(.top, 3)
+                }
             }
-            if !server.output.isEmpty {
-                Button("Copy full status", systemImage: "doc.on.doc") { copy(server.output) }
-                    .buttonStyle(.plain).font(.caption2).foregroundStyle(.secondary).padding(.top, 3)
-            }
+            .frame(maxWidth: .infinity, alignment: .topLeading)
+            .padding(10)
         }
-        .frame(maxWidth: .infinity, alignment: .topLeading)
-        .padding(10)
+        .scrollIndicators(.never)
+        .frame(maxHeight: .infinity)
         .background(Color.white.opacity(0.04), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
     }
 

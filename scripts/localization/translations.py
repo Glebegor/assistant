@@ -777,4 +777,6 @@ T = {
     "Connected.": ("Підключено.", "Připojeno.", "Подключено."),
     "No answer.": ("Немає відповіді.", "Žádná odpověď.", "Нет ответа."),
     "RightHand connects with your SSH key from ssh-agent, like Terminal. If the key has a passphrase, unlock it once with `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` — RightHand never asks for or keeps the passphrase.": ("RightHand підключається твоїм SSH-ключем з ssh-agent, як Термінал. Якщо ключ має пароль, розблокуй його один раз: `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` — RightHand ніколи не питає й не зберігає пароль.", "RightHand se připojuje tvým SSH klíčem z ssh-agenta, stejně jako Terminál. Má-li klíč heslo, odemkni ho jednou: `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` — RightHand se na heslo nikdy neptá ani ho neukládá.", "RightHand подключается твоим SSH-ключом из ssh-agent, как Терминал. Если у ключа есть пароль, разблокируй его один раз: `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` — RightHand никогда не спрашивает и не хранит пароль."),
+    "Sign in again": ("Увійти знову", "Přihlásit znovu", "Войти снова"),
+    "Fix in Settings": ("Виправити в Налаштуваннях", "Opravit v Nastavení", "Исправить в Настройках"),
 }

@@ -234,6 +234,7 @@
 "Files you drop and new screenshots are copied into this folder. Each Shelf folder is a subfolder. Your originals stay where they are." = "Перетягнуті файли й нові знімки екрана копіюються в цю папку. Кожна папка Полиці — це підпапка. Оригінали лишаються на місці.";
 "Finish signing in in your browser…" = "Заверши вхід у браузері…";
 "Firefox doesn't let other apps see its address bar, so it isn't blocked yet." = "Firefox не дає іншим застосункам бачити адресний рядок, тому поки не блокується.";
+"Fix in Settings" = "Виправити в Налаштуваннях";
 "Flash v2.5 (fast, cheaper)" = "Flash v2.5 (швидко, дешевше)";
 "Focus" = "Фокус";
 "Focus %@ · %lld sessions" = "Фокус %@ · сесій: %lld";
@@ -571,6 +572,7 @@
 "Show the files in Finder" = "Показати файли у Finder";
 "Sign In" = "Увійти";
 "Sign Out" = "Вийти";
+"Sign in again" = "Увійти знову";
 "Sign in with Google" = "Увійти через Google";
 "Sign in with Microsoft" = "Увійти через Microsoft";
 "Sign in with your Copilot subscription for the same models as in VS Code (Claude, the newest GPT). This uses the API of the Copilot editor plugins, which GitHub doesn't offer to other apps: it may stop working, and GitHub could limit the account. Without signing in, Copilot uses GitHub Models: create a fine-grained GitHub token with the “Models: read” permission and paste it as the API key." = "Увійди з підпискою Copilot, щоб мати ті самі моделі, що й у VS Code (Claude, найновіші GPT). Це API плагінів Copilot для редакторів, яке GitHub не відкриває іншим програмам: воно може перестати працювати, а GitHub може обмежити акаунт. Без входу Copilot використовує GitHub Models: створи fine-grained токен GitHub із дозволом «Models: read» і встав його як ключ API.";

@@ -77,6 +77,8 @@ final class HomeServer {
         enum State: Sendable { case ok, info, warning, failed }
         let id: Int
         let state: State
+        /// The heading it's under ("Windows host"), empty when there is none.
+        let section: String
         let name: String
         let value: String
     }
@@ -86,6 +88,8 @@ final class HomeServer {
     }
 
     private(set) var mode: Mode?
+    /// What the PC adds after the mode, e.g. "WSL stopped".
+    private(set) var modeNote: String?
     private(set) var checks: [Check] = []
     private(set) var output = ""
     private(set) var phase: Phase = .idle
@@ -139,8 +143,9 @@ final class HomeServer {
             errorMessage = nil
             lastChecked = Date()
             let parsed = Self.parse(output)
-            if !parsed.checks.isEmpty { checks = parsed.checks }
-            if let mode = parsed.mode { self.mode = mode }
+            // The status is the whole picture: replace what was shown, so nothing stale stays.
+            if command == "status" || !parsed.checks.isEmpty { checks = parsed.checks }
+            if let mode = parsed.mode { self.mode = mode; modeNote = parsed.note }
         } else {
             errorMessage = Self.explain(output, timedOut: result.timedOut)
         }
@@ -148,31 +153,58 @@ final class HomeServer {
 
     // MARK: Parsing
 
-    static func parse(_ output: String) -> (mode: Mode?, checks: [Check]) {
+    /// Reads both layouts the PC prints: tagged lines ("[ OK ] Docker: active") and plain
+    /// sections ("-- WSL VM ---" then "  State        Ubuntu stopped"). "MODE: GAMING (WSL stopped)"
+    /// gives the mode and its note.
+    static func parse(_ output: String) -> (mode: Mode?, note: String?, checks: [Check]) {
         var mode: Mode?
+        var note: String?
         var checks: [Check] = []
+        var section = ""
+        func add(_ state: Check.State, _ name: String, _ value: String) {
+            let value = value.replacingOccurrences(of: "\\s{2,}", with: " · ", options: .regularExpression)
+            checks.append(Check(id: checks.count, state: state, section: section, name: name, value: value))
+        }
         for line in output.components(separatedBy: .newlines) {
             let trimmed = line.trimmingCharacters(in: .whitespaces)
+            if trimmed.isEmpty { continue }
             if trimmed.uppercased().hasPrefix("MODE:") {
-                mode = Mode(rawValue: trimmed.dropFirst(5).trimmingCharacters(in: .whitespaces).lowercased())
+                let rest = trimmed.dropFirst(5).trimmingCharacters(in: .whitespaces)
+                let word = rest.prefix { $0.isLetter }
+                mode = Mode(rawValue: word.lowercased())
+                let extra = rest.dropFirst(word.count).trimmingCharacters(in: CharacterSet(charactersIn: " ()"))
+                note = extra.isEmpty ? nil : extra
                 continue
             }
-            guard trimmed.hasPrefix("["), let close = trimmed.firstIndex(of: "]") else { continue }
-            let tag = trimmed[trimmed.index(after: trimmed.startIndex)..<close].trimmingCharacters(in: .whitespaces).uppercased()
-            let rest = trimmed[trimmed.index(after: close)...].trimmingCharacters(in: .whitespaces)
-            let parts = rest.split(separator: ":", maxSplits: 1)
-            let name = parts.first.map { String($0).trimmingCharacters(in: .whitespaces) } ?? rest
-            let value = parts.count > 1 ? String(parts[1]).trimmingCharacters(in: .whitespaces)
-                .replacingOccurrences(of: "\\s{2,}", with: " · ", options: .regularExpression) : ""
-            let state: Check.State = switch tag {
-            case "OK": .ok
-            case "!!", "WARN", "WARNING": .warning
-            case "FAIL", "ERR", "ERROR", "XX": .failed
-            default: .info
+            if trimmed.hasPrefix("--") {
+                section = trimmed.trimmingCharacters(in: CharacterSet(charactersIn: "- "))
+                continue
             }
-            checks.append(Check(id: checks.count, state: state, name: name, value: value))
+            if trimmed.hasPrefix("["), let close = trimmed.firstIndex(of: "]") {
+                let tag = trimmed[trimmed.index(after: trimmed.startIndex)..<close].trimmingCharacters(in: .whitespaces).uppercased()
+                let rest = trimmed[trimmed.index(after: close)...].trimmingCharacters(in: .whitespaces)
+                let parts = rest.split(separator: ":", maxSplits: 1)
+                let name = parts.first.map { String($0).trimmingCharacters(in: .whitespaces) } ?? rest
+                let value = parts.count > 1 ? String(parts[1]).trimmingCharacters(in: .whitespaces) : ""
+                let state: Check.State = switch tag {
+                case "OK": .ok
+                case "!!", "WARN", "WARNING": .warning
+                case "FAIL", "ERR", "ERROR", "XX": .failed
+                default: .info
+                }
+                add(state, name, value)
+                continue
+            }
+            // "  Name             value": the name ends at the first run of 2+ spaces.
+            guard line.hasPrefix(" "), let gap = trimmed.range(of: "\\s{2,}", options: .regularExpression) else { continue }
+            let name = String(trimmed[..<gap.lowerBound])
+            let value = String(trimmed[gap.upperBound...])
+            let lower = value.lowercased()
+            let state: Check.State = lower.hasPrefix("running") || lower.hasPrefix("ok") ? .ok
+                : lower.contains("error") || lower.contains("fail") ? .failed : .info
+            add(state, name, value)
         }
-        return (mode, checks)
+        return (mode, note, checks)
     }
 
     private static func explain(_ output: String, timedOut: Bool) -> String {
