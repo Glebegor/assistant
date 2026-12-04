@@ -46,11 +46,8 @@ struct TasksView: View {
                 .scrollIndicators(.never)
             }
             if let error = store.errorMessage {
-                Label(error, systemImage: "exclamationmark.triangle.fill")
+                AuthWarning(message: error, openSettings: openSettings) { store.refresh() }
                     .font(.caption)
-                    .foregroundStyle(.orange)
-                    .lineLimit(2)
-                    .frame(maxWidth: .infinity, alignment: .leading)
             }
         }
         .onAppear { if store.isConfigured { store.refreshIfStale() } }

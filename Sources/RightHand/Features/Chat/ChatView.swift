@@ -114,9 +114,8 @@ struct ChatView: View {
                         }
                     }
                     if let error = engine.errorMessage {
-                        Label(error, systemImage: "xmark.octagon.fill")
+                        AuthWarning(message: error, systemImage: "xmark.octagon.fill", color: .red, openSettings: openSettings)
                             .font(.caption)
-                            .foregroundStyle(.red)
                     }
                     Color.clear.frame(height: 1).id("bottom")
                 }

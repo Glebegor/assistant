@@ -8,6 +8,7 @@ struct NotchRootView: View {
     let tasks: TaskStore
     let calendar: CalendarStore
     let notes: NoteStore
+    let server: HomeServer
     let chat: ChatStore
     let voice: VoiceAssistant
     let recorder: ScreenRecorder
@@ -159,6 +160,7 @@ struct NotchRootView: View {
                 case .tasks: TasksView(store: tasks, openSettings: openSettings)
                 case .calendar: CalendarView(store: calendar, openSettings: openSettings)
                 case .notes: NotesView(store: notes)
+                case .server: ServerView(server: server, openSettings: openSettings)
                 case .shelf: ShelfView(store: shelf)
                 case .recorder: RecorderView(recorder: recorder, analyzer: analyzer, openReview: openReview)
                 case .chat: ChatView(store: chat, voice: voice, openSettings: openSettings, openProjects: openProjects)

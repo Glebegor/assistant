@@ -22,6 +22,7 @@
 "%lld min" = "%lld хв";
 "%lld min past your bedtime" = "Уже %lld хв після часу сну";
 "%lld more min" = "Ще %lld хв";
+"%lld of %lld checks OK" = "%lld з %lld перевірок OK";
 "%lld of %lld so far today." = "Сьогодні поки %lld з %lld.";
 "%lld overdue" = "%lld прострочено";
 "%lld tasks · %lld meetings" = "задач: %lld · зустрічей: %lld";
@@ -57,6 +58,8 @@
 "Add your %@ API key in Settings → Assistant." = "Додай ключ API %@ у Налаштуваннях → Асистент.";
 "Add your Notion integration and choose task databases in Settings → Tasks." = "Додай інтеграцію Notion і вибери бази задач у Налаштування → Задачі.";
 "Add, change and remind about habits" = "Додати, змінити звички й нагадування";
+"Address" = "Адреса";
+"Addresses and users of the server" = "Адреси й користувачі сервера";
 "All habits" = "Усі звички";
 "Allow Calendar" = "Дозволити календар";
 "Allow Once" = "Дозволити раз";
@@ -114,8 +117,10 @@
 "Check Now" = "Перевірити";
 "Check for Updates…" = "Перевірити оновлення…";
 "Check for updates automatically" = "Перевіряти оновлення автоматично";
+"Check the server again" = "Перевірити сервер ще раз";
 "Checked %@" = "Перевірено %@";
 "Checking for updates…" = "Перевіряю оновлення…";
+"Checking…" = "Перевіряю…";
 "Choose a project or chat" = "Вибери проєкт або чат";
 "Choose the microphone" = "Вибрати мікрофон";
 "Claude and ChatGPT, what they know about you and what they may do on your Mac." = "Claude і ChatGPT: що вони знають про тебе і що можуть робити на твоєму Mac.";
@@ -138,13 +143,14 @@
 "Close the laptop and get some rest." = "Закривай ноутбук і відпочивай.";
 "Close the laptop and get some rest. Good night!" = "Закривай ноутбук і відпочивай. Добраніч!";
 "Computer sound" = "Звук з комп'ютера";
-"Connect" = "Підключити";
+"Connect" = "Підключення";
 "Connect Google to see your calendar" = "Підключи Google, щоб бачити календар";
 "Connect Notion" = "Підключити Notion";
 "Connect Notion or ClickUp to see your tasks" = "Підключи Notion або ClickUp, щоб бачити задачі";
 "Connect Notion to see your tasks" = "Підключи Notion, щоб бачити задачі";
 "Connect them in Settings → Services." = "Підключи їх у Налаштування → Сервіси.";
 "Connected" = "Підключено";
+"Connected." = "Підключено.";
 "Continue automatically" = "Продовжувати автоматично";
 "Copied" = "Скопійовано";
 "Copied image" = "Скопійоване зображення";
@@ -156,6 +162,7 @@
 "Copy Link" = "Копіювати посилання";
 "Copy answer" = "Копіювати відповідь";
 "Copy code" = "Копіювати код";
+"Copy full status" = "Копіювати весь стан";
 "Couldn't check for updates" = "Не вдалося перевірити оновлення";
 "Couldn't install the update: %@" = "Не вдалося встановити оновлення: %@";
 "Couldn't load the model list (error %lld)." = "Не вдалося завантажити список моделей (помилка %lld).";
@@ -170,6 +177,7 @@
 "Create a free key in Google AI Studio and paste it as the API key." = "Створи безкоштовний ключ у Google AI Studio і встав його як ключ API.";
 "Create folder %@" = "Створити папку %@";
 "Create folders" = "Створення папок";
+"Current mode" = "Поточний режим";
 "Cut" = "Вирізати";
 "Decisions" = "Рішення";
 "Default microphone" = "Мікрофон за замовчуванням";
@@ -226,6 +234,7 @@
 "Files you drop and new screenshots are copied into this folder. Each Shelf folder is a subfolder. Your originals stay where they are." = "Перетягнуті файли й нові знімки екрана копіюються в цю папку. Кожна папка Полиці — це підпапка. Оригінали лишаються на місці.";
 "Finish signing in in your browser…" = "Заверши вхід у браузері…";
 "Firefox doesn't let other apps see its address bar, so it isn't blocked yet." = "Firefox не дає іншим застосункам бачити адресний рядок, тому поки не блокується.";
+"Fix in Settings" = "Виправити в Налаштуваннях";
 "Flash v2.5 (fast, cheaper)" = "Flash v2.5 (швидко, дешевше)";
 "Focus" = "Фокус";
 "Focus %@ · %lld sessions" = "Фокус %@ · сесій: %lld";
@@ -238,6 +247,7 @@
 "For This Chat" = "Для чату";
 "For This Project" = "Для проєкту";
 "Friday and Saturday nights" = "Ночі з п'ятниці й суботи";
+"Gaming" = "Ігри";
 "General" = "Загальні";
 "Get one at %@" = "Отримати на %@";
 "GitHub didn't start the sign-in. Try again." = "GitHub не почав вхід. Спробуй ще раз.";
@@ -256,6 +266,9 @@
 "Habits" = "Звички";
 "Habits show at the top of the Tasks tab. Click one to mark it; right-click a counted habit to take one back." = "Звички показуються вгорі вкладки Tasks. Натисни, щоб відмітити; правий клік на звичці з кількістю — забрати один.";
 "Hi! I'm RightHand, your right hand on the Mac." = "Привіт! Я RightHand, твоя права рука на Mac.";
+"Home Server" = "Домашній сервер";
+"Home server" = "Домашній сервер";
+"Home server: %@ mode" = "Домашній сервер: режим %@";
 "Homework" = "Домашні завдання";
 "How productive the meeting was" = "Наскільки продуктивною була зустріч";
 "How the AI should work in this project, e.g. “Help me with my thesis. Answer in Ukrainian, briefly.”" = "Як AI має працювати в цьому проєкті, напр. «Допомагай з дипломом. Відповідай українською, коротко.»";
@@ -286,6 +299,8 @@
 "Later" = "Пізніше";
 "Later on weekends" = "Пізніше на вихідних";
 "Lecture" = "Лекція";
+"Linux (WSL)" = "Linux (WSL)";
+"Linux address" = "Адреса Linux";
 "List %@" = "Переглянути вміст %@";
 "List ClickUp tasks" = "Показати задачі ClickUp";
 "List files" = "Перегляд файлів";
@@ -315,6 +330,7 @@
 "Microsoft sign-in failed. Try again." = "Не вдалося увійти в Microsoft. Спробуй ще раз.";
 "Microsoft sign-in was cancelled (%@)." = "Вхід у Microsoft скасовано (%@).";
 "Minimize" = "Згорнути";
+"Mode status" = "Стан режиму";
 "Model" = "Модель";
 "Models from GitHub Models; a Copilot subscription gives higher limits." = "Моделі з GitHub Models; підписка Copilot дає більші ліміти.";
 "Move %@ to %@" = "Перемістити %@ у %@";
@@ -340,6 +356,7 @@
 "Next Week" = "Наступний тиждень";
 "Next time" = "Наступного разу";
 "No answer came back." = "Відповідь не надійшла.";
+"No answer." = "Немає відповіді.";
 "No databases found. In Notion, open a task database → ••• → Connections → add your integration, then press Reload." = "Баз не знайдено. У Notion відкрий базу задач → ••• → Connections → додай свою інтеграцію, потім натисни «Оновити бази».";
 "No folders yet." = "Папок ще немає.";
 "No habits for today" = "На сьогодні звичок немає";
@@ -351,6 +368,7 @@
 "No recordings yet." = "Записів ще немає.";
 "No screen to record." = "Немає екрана для запису.";
 "No speech was found in this recording." = "У цьому записі не знайдено мовлення.";
+"No status yet." = "Стану ще немає.";
 "No tasks were agreed on." = "Задач не домовлялися.";
 "No transcript yet." = "Транскрипту ще немає.";
 "None" = "Немає";
@@ -392,6 +410,7 @@
 "Open in Google Calendar" = "Відкрити в Google Calendar";
 "Open in Jira" = "Відкрити в Jira";
 "Open in Notion" = "Відкрити в Notion";
+"Open in Terminal" = "Відкрити в Терміналі";
 "Open issues assigned to you" = "Відкриті тікети, призначені тобі";
 "Open questions" = "Відкриті питання";
 "Open tasks assigned to you or to nobody" = "Відкриті задачі, призначені тобі або нікому";
@@ -417,6 +436,7 @@
 "Play" = "Відтворити";
 "Play sound" = "Відтворити звук";
 "Pomodoro" = "Pomodoro";
+"Port" = "Порт";
 "Postpone %lld min" = "Відкласти на %lld хв";
 "Preparing %@…" = "Готую: %@…";
 "Preparing the speech model. The first time this takes a few minutes." = "Готую модель розпізнавання. Перший раз це займає кілька хвилин.";
@@ -496,12 +516,15 @@
 "Review" = "Рев'ю";
 "Reviews of your recordings: summary, timeline, tasks and assessment." = "Ревʼю твоїх записів: підсумок, таймлайн, задачі й оцінка.";
 "RightHand %@ is available" = "Доступний RightHand %@";
+"RightHand connects with your SSH key from ssh-agent, like Terminal. If the key has a passphrase, unlock it once with `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` — RightHand never asks for or keeps the passphrase." = "RightHand підключається твоїм SSH-ключем з ssh-agent, як Термінал. Якщо ключ має пароль, розблокуй його один раз: `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` — RightHand ніколи не питає й не зберігає пароль.";
 "RightHand is connected to Google. You can close this tab." = "RightHand підключено до Google. Цю вкладку можна закрити.";
 "RightHand is connected. You can close this tab." = "RightHand підключено. Цю вкладку можна закрити.";
 "RightHand is up to date" = "RightHand оновлений";
 "RightHand needs access to your Desktop to add screenshots automatically" = "RightHand потрібен доступ до Робочого столу, щоб додавати знімки екрана автоматично";
 "Run Terminal commands" = "Команди Терміналу";
 "Run a command in %@" = "Виконати команду в %@";
+"Runs work, gaming or status here (the PC's mode.ps1 behind SSH)." = "Тут запускаються work, gaming і status (mode.ps1 на ПК через SSH).";
+"Runs “%@” on the PC" = "Запускає «%@» на ПК";
 "Same as RightHand" = "Як у RightHand";
 "Same as the chat" = "Як у чаті";
 "Save" = "Зберегти";
@@ -532,6 +555,8 @@
 "Send" = "Надіслати";
 "Send (Return)" = "Надіслати (Return)";
 "Send Recording" = "Надіслати запис";
+"Server" = "Сервер";
+"Server settings" = "Налаштування сервера";
 "Services" = "Сервіси";
 "Sessions" = "Сесії";
 "Settings" = "Налаштування";
@@ -547,6 +572,7 @@
 "Show the files in Finder" = "Показати файли у Finder";
 "Sign In" = "Увійти";
 "Sign Out" = "Вийти";
+"Sign in again" = "Увійти знову";
 "Sign in with Google" = "Увійти через Google";
 "Sign in with Microsoft" = "Увійти через Microsoft";
 "Sign in with your Copilot subscription for the same models as in VS Code (Claude, the newest GPT). This uses the API of the Copilot editor plugins, which GitHub doesn't offer to other apps: it may stop working, and GitHub could limit the account. Without signing in, Copilot uses GitHub Models: create a fine-grained GitHub token with the “Models: read” permission and paste it as the API key." = "Увійди з підпискою Copilot, щоб мати ті самі моделі, що й у VS Code (Claude, найновіші GPT). Це API плагінів Copilot для редакторів, яке GitHub не відкриває іншим програмам: воно може перестати працювати, а GitHub може обмежити акаунт. Без входу Copilot використовує GitHub Models: створи fine-grained токен GitHub із дозволом «Models: read» і встав його як ключ API.";
@@ -589,6 +615,9 @@
 "Streaks, completion and a calendar of your habits" = "Серії, виконання і календар твоїх звичок";
 "Summarizing the earlier conversation…" = "Стискаю попередню частину розмови…";
 "Summary" = "Підсумок";
+"Switch to it" = "Перемкнути";
+"Switching…" = "Перемикаю…";
+"Tailscale name" = "Ім'я в Tailscale";
 "Take an Eye Break Now" = "Відпочити очам зараз";
 "Talk shortcut" = "Сполучення для розмови";
 "Talk to %@ (%@)" = "Поговорити з %@ (%@)";
@@ -598,6 +627,7 @@
 "Tasks assigned to others are hidden" = "Задачі, призначені іншим, приховано";
 "Tasks done" = "Виконані задачі";
 "Team meeting" = "Командна зустріч";
+"Test Connection" = "Перевірити з'єднання";
 "Text, images and files you copy appear here." = "Тут з'являється скопійований текст, зображення й файли.";
 "The 20-20-20 rule: every 20 minutes, look 20 feet (6 m) away for 20 seconds." = "Правило 20-20-20: кожні 20 хвилин дивись на 6 м удалину протягом 20 секунд.";
 "The AI can find, read and change your ClickUp tasks (it asks first)." = "AI може знаходити, читати й змінювати твої задачі ClickUp (спершу питає).";
@@ -607,6 +637,7 @@
 "The ElevenLabs API key was rejected." = "Ключ API ElevenLabs відхилено.";
 "The GitHub sign-in failed." = "Не вдалося увійти через GitHub.";
 "The code expired. Sign in again." = "Код застарів. Увійди ще раз.";
+"The command failed." = "Команда не вдалася.";
 "The download doesn't contain RightHand." = "У завантаженні немає RightHand.";
 "The download failed." = "Завантаження не вдалося.";
 "The first time, macOS asks to let RightHand control each browser. Click OK." = "Першого разу macOS спитає, чи дозволити RightHand керувати кожним браузером. Натисни OK.";
@@ -619,6 +650,11 @@
 "The recording couldn't be saved." = "Запис не вдалося зберегти.";
 "The review came back in an unexpected form. Try Analyze Again." = "Рев'ю прийшло в незвичному вигляді. Спробуй «Проаналізувати знову».";
 "The review was cut off (the model's answer limit). Try Analyze Again or choose another model." = "Ревʼю обірвалося (ліміт відповіді моделі). Спробуй Analyze Again або вибери іншу модель.";
+"The server doesn't answer. Is the PC on and Tailscale connected?" = "Сервер не відповідає. ПК увімкнений і Tailscale підключений?";
+"The server is in this mode" = "Сервер у цьому режимі";
+"The server refused the SSH key. Unlock the key (below) or check the user name." = "Сервер відхилив SSH-ключ. Розблокуй ключ (нижче) або перевір ім'я користувача.";
+"The server's address can't be found. Check it in Settings → Home Server." = "Адресу сервера не знайдено. Перевір її в Налаштуваннях → Домашній сервер.";
+"The server's identity changed since the last connection. Check it in Terminal before connecting." = "Ідентифікатор сервера змінився з минулого підключення. Перевір це в Терміналі, перш ніж підключатися.";
 "The sign-in was cancelled on GitHub." = "Вхід скасовано на GitHub.";
 "The timer starts over when you're away from the Mac for 2 minutes or lock the screen. During a break press Esc to skip." = "Таймер починається знову, якщо ти відійшов від Mac на 2 хвилини або заблокував екран. Під час перерви натисни Esc, щоб пропустити.";
 "The voice assistant: shortcut, wake word, microphone, languages and voice." = "Голосовий помічник: сполучення клавіш, слово виклику, мікрофон, мови й голос.";
@@ -653,6 +689,7 @@
 "Turn Off" = "Вимкнути";
 "Turn on Ellipse" = "Увімкнути Ellipse";
 "Undo" = "Скасувати";
+"Unlock the key once, in Terminal" = "Розблокуй ключ один раз у Терміналі";
 "Unpin panel" = "Відкріпити панель";
 "Untitled" = "Без назви";
 "Up to %lld hours · about 1.5 GB per hour · voice and computer sound on separate tracks" = "До %lld годин · близько 1,5 ГБ за годину · голос і звук комп'ютера на окремих доріжках";
@@ -663,6 +700,8 @@
 "Use This Folder" = "Використати цю папку";
 "Use project memory" = "Використати пам'ять проєкту";
 "Use ⌘, ⌥ or ⌃ together with a key." = "Використай ⌘, ⌥ або ⌃ разом із клавішею.";
+"Used for Connect and Open in Terminal on the Server tab." = "Для підключення й «Відкрити в Терміналі» на вкладці Сервер.";
+"User" = "Користувач";
 "Version %@" = "Версія %@";
 "Version %@ (%@)" = "Версія %@ (%@)";
 "Version and links." = "Версія й посилання.";
@@ -683,6 +722,8 @@
 "Who you are, what you work on, how you like answers, links (GitHub, LinkedIn, website…). Claude and ChatGPT read this at the start of every chat." = "Хто ти, над чим працюєш, які відповіді любиш, посилання (GitHub, LinkedIn, сайт…). Claude і ChatGPT читають це на початку кожного чату.";
 "Who you are, what you work on, how you like answers, links (GitHub, LinkedIn, website…). Every AI reads this at the start of every chat." = "Хто ти, над чим працюєш, які відповіді любиш, посилання (GitHub, LinkedIn, сайт…). Кожен AI читає це на початку кожного чату.";
 "Window" = "Вікно";
+"Windows: mode switch" = "Windows: перемикач режимів";
+"Work" = "Робота";
 "Work with the whole Mac" = "Працювати з усім Mac";
 "Workshop" = "Воркшоп";
 "Write down anything. The AI can read your notes and send you links to them." = "Записуй що завгодно. AI може читати твої нотатки й надсилати посилання на них.";
@@ -692,6 +733,7 @@
 "Writing the review…" = "Пишу рев'ю…";
 "You have %@." = "У тебе %@.";
 "You have %@. RightHand downloads the new version, replaces itself in Applications and starts again." = "У тебе %@. RightHand завантажить нову версію, замінить себе в «Програмах» і перезапуститься.";
+"Your PC at home, reached over Tailscale: its mode switch and its Linux." = "Твій домашній ПК через Tailscale: перемикач режимів і його Linux.";
 "Your microphone, on its own track" = "Твій мікрофон, на окремій доріжці";
 "Your open Jira issues appear in the Tasks tab (tick one to move it to Done), and the AI can search and read issues." = "Твої відкриті тікети Jira з'являються у вкладці «Задачі» (кружечок — перевести в Done), а AI може шукати й читати тікети.";
 "Your recordings will appear here. They're saved in Movies → RightHand Recordings." = "Тут з'являться твої записи. Вони зберігаються у Фільми → RightHand Recordings.";
@@ -714,6 +756,8 @@
 "mark done" = "позначити виконаною";
 "min" = "хв";
 "of %lld" = "з %lld";
+"offline" = "офлайн";
+"online" = "онлайн";
 "priority “%@”" = "пріоритет «%@»";
 "quitting" = "кидаю";
 "recordings only" = "лише записи";

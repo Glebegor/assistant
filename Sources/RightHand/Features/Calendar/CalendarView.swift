@@ -20,7 +20,7 @@ struct CalendarView: View {
                 Timeline(store: store)
             }
             if let error = store.errorMessage {
-                Label(error, systemImage: "exclamationmark.triangle.fill").font(.caption).foregroundStyle(.orange).lineLimit(2)
+                AuthWarning(message: error, openSettings: openSettings) { Task { await store.load() } }.font(.caption)
             }
         }
         .onAppear { store.refreshIfStale() }

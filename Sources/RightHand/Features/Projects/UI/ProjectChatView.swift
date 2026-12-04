@@ -132,9 +132,13 @@ struct ProjectChatView: View {
 
     private func errorBanner(_ message: String) -> some View {
         HStack {
-            Label(message, systemImage: "exclamationmark.triangle.fill").foregroundStyle(.orange)
-            Spacer()
-            if message.contains("Settings") { Button("Open Settings", action: openSettings) }
+            if AuthIssue.from(message) != nil {
+                AuthWarning(message: message, openSettings: openSettings)
+            } else {
+                Label(message, systemImage: "exclamationmark.triangle.fill").foregroundStyle(.orange)
+                Spacer()
+                if message.contains("Settings") { Button("Open Settings", action: openSettings) }
+            }
         }
         .font(.callout)
         .frame(maxWidth: 820)
